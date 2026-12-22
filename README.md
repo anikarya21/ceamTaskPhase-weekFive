@@ -17,6 +17,12 @@
 
 <br>
 
+<br>
+
+<img src="val_batch0_pred.jpg" width=50% height=50%>
+
+<br>
+
 [Elon Musk - 1st Mega Workflow](https://drive.google.com/file/d/1qXC5PAdeh1V7BFD_xocICG6Zh0IjwVCr/view?usp=drive_link)
 
 <br>
